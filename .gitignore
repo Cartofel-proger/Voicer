@@ -1,0 +1,16 @@
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Настройки PyCharm
+.idea/
+
+# Тяжёлые нейросети и аудиофайлы
+vosk-model*/
+*.onnx
+*.onnx.json
+*.wav
+*.mp3
+model/
